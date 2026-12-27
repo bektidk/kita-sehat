@@ -14,6 +14,11 @@
 </head>
 <body>
   <!-- Header & Navigasi -->
+  <script>
+    if (!localStorage.getItem('kitasehat_demo_uid')) {
+      document.body.classList.add('guest');
+    }
+  </script>
   <header class="top">
     <span class="brand">
       <img src="img/logo.png" alt="" width="36" height="36">
