@@ -1,0 +1,26 @@
+{
+  "id": "/index.html",
+  "name": "KitaSehat",
+  "short_name": "KitaSehat",
+  "description": "Sistem Informasi Antrean dan Rekam Medis Klinik Pratama",
+  "lang": "id",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "img/icon-web-app.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "img/icon-web-app.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
